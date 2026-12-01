@@ -672,3 +672,8 @@ For questions, collaboration opportunities, or inquiries about this solution, fe
 **🏝️ Built for the Barbados Lands and Surveys Department**
 
 *Modernizing land records, one survey plan at a time.* ✨
+
+
+## Local submission reviewer
+
+Open `docs/submission-reviewer.html` in a browser and choose `data/final_submission.csv` after running inference. The page previews records and polygon coordinates locally; it does not run inference or upload the file.
